@@ -178,11 +178,12 @@ margin-bottom: 20px;
 
 .language__img {
     width: 100%;
-    max-width: 100px;
+    max-width: 120px;
 }
 
 .language {
-    width: 25%;
+    display: flex;
+    justify-content: center;
 }
 
 .language__img--wrapper {
@@ -192,6 +193,10 @@ margin-bottom: 20px;
 }
 
 .language__list {
-    display: flex;
+    display: grid;
     width: 100%;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px 32px;
+    justify-items: center;
+    align-items: center;
 }
